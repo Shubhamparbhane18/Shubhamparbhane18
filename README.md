@@ -3,7 +3,7 @@
 Full-stack web developer focused on building clean, responsive and scalable web applications with JavaScript.
 
 📍 Pune, Maharashtra, India
-📫 [shubhamparbhane18@gmail.com](mailto:shubhamparbhane18@gmail.com) · [LinkedIn](https://linkedin.com/in/your-link)
+📫 [shubhamparbhane18@gmail.com](mailto:shubhamparbhane18@gmail.com) · [LinkedIn]([https://linkedin.com/in/your-link](https://www.linkedin.com/in/shubhamparbhane18/))
 
 ---
 
